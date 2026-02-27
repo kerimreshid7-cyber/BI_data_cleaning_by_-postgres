@@ -1,0 +1,32 @@
+# Customer Orders Analysis
+
+## Description
+This project analyzes customer orders to identify top customers, discounts, and delayed shipments. It is designed to practice BI concepts using PostgreSQL on Ubuntu.
+
+## Tables
+- `customers` (customer info)
+- `orders` (order info, including discounts, shipped dates)
+
+## BI Concepts Used
+- NULL handling (IS NULL, COALESCE, NULLIF)
+- Aggregation (SUM, AVG)
+- GROUP BY
+- JOINs
+- Window functions (RANK, LAG)
+- CTEs
+- Subqueries
+
+## How to run
+1. Open terminal / psql
+2. Run SQL scripts in order:
+   - SQL/01_create_tables.sql
+   - SQL/02_insert_data.sql
+   - SQL/03_queries.sql
+3. Results will be exported or displayed in terminal
+
+## Output
+- Screenshots or CSV/text files in Screenshots/ folder
+## Query Output Example
+
+![Student Result Analysis](/home/kerim/Pictures/Screenshots/Screenshot%20rom%202026-02-09%2018-11-30.png)
+f
